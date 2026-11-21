@@ -1,10 +1,10 @@
 {
   "id": "kctg-a5e",
   "title": "Kris's Compendium of Trade Goods - A5e edition",
-  "version": "1.32.2",
+  "version": "1.33.0",
   "compatibility": {
     "minimum": "14",
-    "verified": "14.369"
+    "verified": "14.370"
   },
   "description": "This is the A5e port if Kris's Compendium of Trade Goods",
   "authors": [
@@ -60,7 +60,7 @@
         "type": "system",
         "compatibility": {
           "minimum": "1.2.4",
-          "verified": "1.3.4"
+          "verified": "1.5.3"
         }
       }
     ],
@@ -69,7 +69,7 @@
         "id": "kctg-5e",
         "type": "module",
         "compatibility": {
-          "minimum": "1.32.0"
+          "minimum": "1.33.0"
         }
       }
     ]
