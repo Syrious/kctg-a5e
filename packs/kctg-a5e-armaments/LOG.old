@@ -1,8 +1,5 @@
-2026/11/21-06:54:34.612 49f4 Recovering log #4
-2026/11/21-06:54:34.615 49f4 Delete type=0 #4
-2026/11/21-06:54:34.615 49f4 Delete type=3 #2
-2026/11/21-06:54:48.744 3b08 Level-0 table #9: started
-2026/11/21-06:54:48.744 3b08 Level-0 table #9: 0 bytes OK
-2026/11/21-06:54:48.745 3b08 Delete type=0 #7
-2026/11/21-06:54:48.746 3b08 Manual compaction at level-0 from '!folders!33NVtm29K938mw05' @ 72057594037927935 : 1 .. '!items!zjkYH9EI0FwHd1nV' @ 0 : 0; will stop at (end)
-2026/11/21-06:54:48.746 3b08 Manual compaction at level-1 from '!folders!33NVtm29K938mw05' @ 72057594037927935 : 1 .. '!items!zjkYH9EI0FwHd1nV' @ 0 : 0; will stop at (end)
+2026/12/18-07:31:15.533 32fc Delete type=3 #1
+2026/12/18-07:35:07.068 2a84 Level-0 table #5: started
+2026/12/18-07:35:07.070 2a84 Level-0 table #5: 139658 bytes OK
+2026/12/18-07:35:07.071 2a84 Delete type=0 #3
+2026/12/18-07:35:07.071 2a84 Manual compaction at level-0 from '!folders!33NVtm29K938mw05' @ 72057594037927935 : 1 .. '!items!zjkYH9EI0FwHd1nV' @ 0 : 0; will stop at (end)
